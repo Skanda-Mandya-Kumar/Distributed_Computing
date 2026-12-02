@@ -1,0 +1,1 @@
+Strong scaling fixes M,N,K; speedup is serial time divided by parallel time and efficiency divides by ranks times requested threads. Weak scaling increases M proportionally to ranks with N,K fixed; efficiency is one-rank hybrid time divided by scaled time. Rank count is not node count: use host allocation and record placement.
