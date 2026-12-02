@@ -1,0 +1,1 @@
+MPI_Wtime measures elapsed wall time after an initial barrier. Report maximum rank total, compute and communication durations independently; maxima need not sum to total. Allocation of local C is included in compute. Input generation and correctness checking are excluded. Collective waiting is included in communication time.
