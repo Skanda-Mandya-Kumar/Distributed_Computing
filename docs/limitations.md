@@ -1,0 +1,1 @@
+The algorithm uses 1D row decomposition with replicated B and root gathering. It does not overlap communication and compute, implement LU decomposition or use distributed BLAS. MPI count limits are checked. Build, multi-node runs and performance gains remain unverified.
