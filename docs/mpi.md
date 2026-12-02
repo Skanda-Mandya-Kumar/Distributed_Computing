@@ -1,0 +1,1 @@
+MPI ranks have separate address spaces even on one host. Scatterv distributes uneven contiguous row slabs of A, Bcast replicates B, and Gatherv assembles C. Counts and displacements are in double elements. MPI calls are confined to the initializing thread using MPI_THREAD_FUNNELED.
