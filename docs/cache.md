@@ -1,0 +1,1 @@
+Row-major i-k-j traversal reuses A[i,k] while streaming contiguous B and C rows. Blocking bounds the working set; three square double tiles occupy approximately 24*T*T bytes. This is a heuristic, not an exact cache footprint. Choose tile sizes empirically.
