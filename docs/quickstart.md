@@ -1,0 +1,1 @@
+Install a C++17 compiler, CMake, MPI and OpenMP. Run cmake -S . -B build -DCMAKE_BUILD_TYPE=Release, cmake --build build -j, ctest --test-dir build, and bash tests/smoke.sh. Use mpirun -np 4 ./build/gemm hybrid 1024 1024 1024 2 32. For cluster runs adapt scripts/slurm.sh to local scheduler policy.
