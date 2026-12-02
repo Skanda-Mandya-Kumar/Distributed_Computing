@@ -1,0 +1,1 @@
+OpenMP parallel for assigns disjoint output row blocks to threads using static scheduling. Threads share input matrices and write independent output rows. The inner SIMD loop traverses contiguous columns. Thread creation and scheduling overhead can dominate small problems.
