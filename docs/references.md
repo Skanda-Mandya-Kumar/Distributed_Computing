@@ -1,0 +1,3 @@
+- [MPI Forum standards](https://www.mpi-forum.org/docs/)
+- [OpenMP specifications](https://www.openmp.org/specifications/)
+- [Open MPI documentation](https://docs.open-mpi.org/)
