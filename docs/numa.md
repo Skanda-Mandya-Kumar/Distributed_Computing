@@ -1,0 +1,1 @@
+On multisocket hosts, remote memory access can be slower. Set OMP_PLACES=cores and OMP_PROC_BIND=close or spread and compare. The current vectors are initialized serially, so first-touch placement can be suboptimal. Consider one rank per NUMA domain and parallel initialization as future work. Avoid oversubscription.
