@@ -1,0 +1,1 @@
+One Scatterv, one Bcast and one Gatherv avoid communication inside the multiplication loop. B occupies 8*K*N bytes on every rank. Root owns full A and C. Collective algorithms and network topology determine actual bytes and latency. For large clusters consider 2D SUMMA or distributed B panels; these are not implemented.
