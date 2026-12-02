@@ -1,0 +1,5 @@
+mode,m,n,k,ranks,threads,tile
+hybrid,256,512,512,1,2,32
+hybrid,512,512,512,2,2,32
+hybrid,1024,512,512,4,2,32
+hybrid,2048,512,512,8,2,32
