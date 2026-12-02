@@ -1,0 +1,1 @@
+Unit tests compare blocked and local kernels to serial on rectangular matrices and test uneven and empty row partitions. Smoke tests exercise serial, OpenMP, MPI and hybrid modes. The benchmark checks all small outputs and samples large outputs against scalar dot products. No test execution is claimed until run.
