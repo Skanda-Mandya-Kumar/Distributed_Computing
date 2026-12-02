@@ -1,0 +1,1 @@
+Record CPU model, sockets, cores, memory, network, MPI implementation, compiler flags, host placement, ranks, threads, tile size and repeated timings. CSV files are generated locally. No fabricated measurements are included.
