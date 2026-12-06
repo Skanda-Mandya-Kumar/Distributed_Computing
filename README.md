@@ -6,17 +6,23 @@ A matrix multiplication experimentation suite comparing serial, OpenMP, MPI and 
 
 ![Hybrid system architecture](docs/architecture.svg)
 
+
+
+
+
+
+
 ## Motivation
 
-I wanted to understand how computation scales beyond a single CPU socket by combining thread-level and process-level parallelism.
+I wanted to see what happens when a workload grows beyond one machine and parallelism has to cross a network.
 
 ## Problem Statement
 
-Distributed GEMM must balance local computation against data distribution, synchronization and communication costs.
+Communication and synchronization can offset the benefits of adding compute resources.
 
 ## Project Objectives
 
-Explore MPI row partitioning, OpenMP scheduling, cache blocking and the scalability limits of replicated operands.
+Explore MPI partitioning, OpenMP threads and cache blocking.
 
 ## Design
 
