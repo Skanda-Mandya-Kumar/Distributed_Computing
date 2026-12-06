@@ -6,6 +6,18 @@ A matrix multiplication experimentation suite comparing serial, OpenMP, MPI and 
 
 ![Hybrid system architecture](docs/architecture.svg)
 
+## Motivation
+
+I wanted to understand how computation scales beyond a single CPU socket by combining thread-level and process-level parallelism.
+
+## Problem Statement
+
+Distributed GEMM must balance local computation against data distribution, synchronization and communication costs.
+
+## Project Objectives
+
+Explore MPI row partitioning, OpenMP scheduling, cache blocking and the scalability limits of replicated operands.
+
 ## Design
 
 For A[M,K] and B[K,N], compute C[M,N]. MPI partitions rows of A across ranks, broadcasts B and gathers the resulting rows of C. Within each rank, OpenMP distributes independent output row tiles across threads. The innermost SIMD loop traverses contiguous columns.
